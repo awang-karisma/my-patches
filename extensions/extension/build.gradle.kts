@@ -4,4 +4,7 @@ extension {
 
 android {
     namespace = "id.karisma.morphepatches.extension"
+    buildFeatures {
+        aidl = true
+    }
 }
