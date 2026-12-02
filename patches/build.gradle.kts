@@ -10,15 +10,15 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "id.karisma.morphepatches"
 
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
+        name = "My patches"
         description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        source = "git@github.com:awang-karisma/my-patches.git"
+        author = "karisma"
         contact = "na"
         website = "na"
         license = "GPLv3"

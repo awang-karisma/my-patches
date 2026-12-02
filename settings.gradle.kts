@@ -1,4 +1,4 @@
-rootProject.name = "morphe-patches-template"
+rootProject.name = "id.karisma.morphepatches"
 
 pluginManagement {
     repositories {
